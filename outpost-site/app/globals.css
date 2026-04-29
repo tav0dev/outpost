@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* shadcn tokens — necessários para componentes shadcn */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+
+  /* Outpost — backgrounds */
+  --color-deep: var(--bg-deep);
+  --color-elevated: var(--bg-elevated);
+  --color-surface: var(--bg-light);
+  --color-canvas: var(--bg-pure-white);
+
+  /* Outpost — texto modo escuro */
+  --color-dark-primary: var(--text-dark-primary);
+  --color-dark-secondary: var(--text-dark-secondary);
+  --color-dark-tertiary: var(--text-dark-tertiary);
+  --color-dark-meta: var(--text-dark-meta);
+
+  /* Outpost — texto modo claro */
+  --color-light-primary: var(--text-light-primary);
+  --color-light-secondary: var(--text-light-secondary);
+  --color-light-tertiary: var(--text-light-tertiary);
+  --color-light-meta: var(--text-light-meta);
+
+  /* Electric Indigo — override shadcn accent (seguro: shadcn usa --accent via CSS var, não Tailwind class) */
+  --color-accent: var(--brand-accent);
+  --color-accent-hover: var(--brand-accent-hover);
+  --color-accent-active: var(--brand-accent-active);
+
+  /* Tipografia */
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+
+  /* Border hairline */
+  --border-width-hairline: 0.5px;
+}
+
+:root {
+  /* Outpost — design tokens (PROJECT_CONTEXT seção 2.2) */
+  --bg-deep: #0A0A0B;
+  --bg-elevated: #1C1C1F;
+  --bg-light: #FAFAFA;
+  --bg-pure-white: #FFFFFF;
+
+  --text-dark-primary: #E5E5E7;
+  --text-dark-secondary: #A1A1A6;
+  --text-dark-tertiary: #8A8A90;
+  --text-dark-meta: #6B6B70;
+
+  --text-light-primary: #0A0A0B;
+  --text-light-secondary: #4A4A50;
+  --text-light-tertiary: #6B6B70;
+  --text-light-meta: #8A8A90;
+
+  --brand-accent: #7C6FF0;
+  --brand-accent-hover: #8F84FF;
+  --brand-accent-active: #6F62E0;
+
+  --border-dark: rgba(229, 229, 231, 0.1);
+  --border-light: rgba(10, 10, 11, 0.08);
+  --border-accent: rgba(124, 111, 240, 0.4);
+
+  /* shadcn base vars (mantidos para compatibilidade) */
+  --background: #FFFFFF;
+  --foreground: #0A0A0B;
+  --card: #FFFFFF;
+  --card-foreground: #0A0A0B;
+  --popover: #FFFFFF;
+  --popover-foreground: #0A0A0B;
+  --primary: #0A0A0B;
+  --primary-foreground: #FAFAFA;
+  --secondary: #F4F4F5;
+  --secondary-foreground: #0A0A0B;
+  --muted: #F4F4F5;
+  --muted-foreground: #6B6B70;
+  --accent: #F4F4F5;
+  --accent-foreground: #0A0A0B;
+  --destructive: #EF4444;
+  --border: rgba(10, 10, 11, 0.08);
+  --input: rgba(10, 10, 11, 0.08);
+  --ring: #7C6FF0;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}

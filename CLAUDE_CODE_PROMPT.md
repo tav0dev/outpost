@@ -22,14 +22,21 @@ PROJECT_CONTEXT.md é a fonte de verdade. Em qualquer dúvida, ele prevalece. N�
 6. **Use apenas as cores e tipografia definidas.**
 7. **Não altere placeholders.**
 8. **Componentes pequenos, tipados, sem `any`.**
-9. **Sem dependências extras.**
+9. Sem dependências extras em runtime.
+Exceção:
+- shadcn/ui permitido (componentes locais)
+- originUI e animatedUI podem ser usados como base, desde que adaptados
+
 10. **Não compense design com cor — use hierarquia.**
+11. **Antes de criar ou alterar arquivos, liste rapidamente o plano da etapa atual.**
+12. **Não avance para a próxima etapa sem minha confirmação explícita: "ok, segue".**
+13. **Ao pausar, mostre arquivos criados/alterados, comandos executados e próximos passos.**
 
 ---
 
 # 🔐 REGRAS DE SEGURANÇA (OBRIGATÓRIO)
 
-11. **Respeite integralmente a seção 15 do PROJECT_CONTEXT.md.**
+14. **Respeite integralmente a seção 15 do PROJECT_CONTEXT.md.**
 
 * Configure security headers no Next.js (`next.config.mjs`)
 * Implemente Content Security Policy corretamente (sem quebrar a aplicação)
@@ -50,6 +57,8 @@ Antes de começar a Etapa 1, confirme que:
 4. Vai pausar em cada 🛑
 5. Vai usar https://tally.so/r/PLACEHOLDER
 6. Entendeu e vai aplicar as regras de segurança
+7. Vai listar o plano antes de executar cada etapa
+8. Só vai avançar quando eu disser "ok, segue"
 
 ---
 

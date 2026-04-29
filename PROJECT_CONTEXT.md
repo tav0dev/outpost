@@ -440,7 +440,10 @@ Termos de uso · Política de privacidade · LGPD
 - **Deploy alvo:** Vercel
 - **Animações:** Intersection Observer nativo (sem libs)
 
-**Sem dependências adicionais** além das listadas. Cada nova dep precisa ser justificada.
+Uso permitido de shadcn/ui (componentes copiados, não dependência runtime).
+
+originUI (coss) e animatedUI podem ser utilizados como referência ou base,
+desde que o código seja adaptado ao design system e não viole regras de segurança.
 
 ---
 
